@@ -5,8 +5,10 @@ A trade loan on BSC testnet whose amounts stay encrypted while you pay on time. 
 
 ## Demo
 
-TBD-post-build:demo-video-url
-TBD-post-build:live-site-url
+[Demo video, 83 seconds](https://dnxtech.github.io/quiet-until-late/demo.mp4)
+
+[Live site](https://dnxtech.github.io/quiet-until-late/) (BSC testnet; the board needs no wallet)
+
 ![The public board](media/board.png)
 
 ## What it does
